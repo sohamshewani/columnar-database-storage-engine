@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include "include/columnar.h"
+
+int main(int argc, char *argv[]) {
+	if (argc != 2) {
+		fprintf(stderr, "Usage: %s <test_file>", argv[0]);
+		exit(EXIT_FAILURE);
+	}
+	char *test_file = argv[1];
+	columnar_db_run_tests(test_file);
+	return 0;
+}
